@@ -61,5 +61,6 @@ Configtx.yaml
 MSP: Member Service Provider: Handle all cryptographic operations
 MSPID: short name of the place that holds all crypto material
 Anchor peers configuration here.
+Don't use SOLO for production environment, only for developing.
 
 Configuration file to genesis create configuration blocks 

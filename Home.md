@@ -1,6 +1,3 @@
-Welcome to the hyperledger wiki!
-
-
 In order to chat use rocket chat (like slack) from the official documentation site.
  
 Two organizations in same network and same channel
@@ -38,10 +35,9 @@ The peers know who is the allowed orderer for them and their organization name (
 
 Apache Kafka
 
-
-
-Anchor peers
-Anchor peers are special peers that allow communication between different organizations.
+Anchor peers (at the genesis create Genesis block)
+Anchor peers are special peers that allow communication between different organizations (anchor peers of the other organization).
+Anchor peers must always used to show the strength of hyperledger.
 
 Chaincodes
 The chaincodes does not run inside the peers, are completely new containers and is completely isolated with different permissions and the only thing that runs inside is the chaincode itself.
@@ -62,6 +58,8 @@ First block of the blockchain (genesis)
 Contains Public keys of all entities of the network and other settings
 The modification is not possible from external parties. Can be modified by a special tool only.
 Configtx.yaml
+MSP: Member Service Provider: Handle all cryptographic operations
+MSPID: short name of the place that holds all crypto material
+Anchor peers configuration here.
 
-
-Configuration file to genesis create configuration blocks
+Configuration file to genesis create configuration blocks 
